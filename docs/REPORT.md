@@ -1,5 +1,11 @@
 # Marlow — coursework report
 
+Student: Sevde Daloglu
+
+Group: 11-413a
+
+Repository: https://github.com/sevdedaloglu/marlow
+
 Marlow is a prototype for a small music service that runs on one computer. The neural nets are used as published. They are not fine-tuned here. The recommender is fit on a public play-count table, because that is the recommendation task, not a pretrained network.
 
 Libraries, on purpose from more than one family: Hugging Face Transformers, Keras Applications (TensorFlow), and PyTorch via torchvision. The recommender uses scikit-learn.

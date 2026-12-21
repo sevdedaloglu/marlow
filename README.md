@@ -1,5 +1,7 @@
 # Marlow
 
+Sevde Daloglu, group 11-413a. Repository: https://github.com/sevdedaloglu/marlow
+
 A local prototype for a small music service. Five ready-made models cover listener notes, spoken lines, a still photo, a short video, and a chat answer. A separate recommender ranks artists from Last.fm play counts. Nothing here calls a hosted model API, and none of the neural nets are trained in this repo.
 
 ## Layout
